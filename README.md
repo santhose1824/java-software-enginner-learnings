@@ -5,7 +5,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Backend Engineering](https://img.shields.io/badge/Backend-Engineering-0A66C2?style=for-the-badge)
 ![DSA](https://img.shields.io/badge/DSA-Learning-6C3483?style=for-the-badge)
-![LLD](https://img.shields.io/badge/Low%20Level%20Design-In%20Progress-2E8B57?style=for-the-badge)
+![LLD](https://img.shields.io/badge/Low%20Level%20Design-Completed-2E8B57?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Learning-In%20Progress-orange?style=for-the-badge)
 
 ---
@@ -16,11 +16,11 @@ This repository documents my journey toward becoming a **Java Software Engineer*
 
 My learning path follows this progression:
 
-1. **Java Programming Fundamentals** — Build a strong foundation in Java.
-2. **Data Structures and Algorithms** — Develop problem-solving and algorithmic thinking.
-3. **Computer Science Fundamentals** — Understand operating systems, networking, and memory management.
-4. **Java Backend Development** — Learn JDBC, Spring Boot, and backend engineering.
-5. **Advanced Backend Concepts** — Explore asynchronous processing, caching, API design, and low-level design.
+1. **Java Programming Fundamentals** — Build a strong foundation in Java and understand its internal mechanisms.
+2. **Data Structures and Algorithms** — Develop problem-solving and algorithmic thinking using Striver's A2Z DSA Sheet.
+3. **Computer Science Fundamentals** — Understand databases, operating systems, networking, and computer architecture.
+4. **Java Backend Development** — Learn JDBC, Spring Boot, Maven, JUnit, and backend engineering.
+5. **Advanced Backend Concepts** — Explore asynchronous processing, caching, API design, messaging, and system architecture.
 6. **DevOps and Cloud** — Learn deployment, infrastructure, containers, and cloud services.
 
 The goal is to understand concepts deeply, write clean and maintainable code, solve problems independently, and develop reliable backend applications.
@@ -29,11 +29,15 @@ The goal is to understand concepts deeply, write clean and maintainable code, so
 
 # 1. ☕ Java Programming Fundamentals
 
+<badge color="success">Completed</badge>
+
 This phase builds the foundation required for Java development and future backend engineering.
 
-**Progress:** 9 of 14 topics completed.
+**Progress: All Java topics completed.**
 
-- [x] Introduction and Syntax
+### Completed Topics
+
+- [x] Introduction and Java Syntax
 - [x] Data Types
 - [x] Type Conversion and Type Casting
 - [x] Conditions and Loops
@@ -41,12 +45,14 @@ This phase builds the foundation required for Java development and future backen
 - [x] Arrays and ArrayList
 - [x] Strings, StringBuilder and StringBuffer
 - [x] Object-Oriented Programming (OOP)
-- [x] File Handling
 - [x] Collections Framework
-- [ ] Stream API (Java)
-- [ ] Threads (Java)
-- [ ] Internals of Java
 - [x] Generics
+- [x] Stream API and Lambda Expressions
+- [x] Threads and Multithreading
+- [x] Asynchronous Programming — CompletableFuture API
+- [x] File Handling
+- [x] JVM Internals
+- [x] Java Memory Management
 
 ### Learning Goal
 
@@ -54,7 +60,9 @@ This phase builds the foundation required for Java development and future backen
 - Write programs using appropriate data types and control flow.
 - Apply object-oriented programming principles.
 - Work with arrays, strings, collections, and generics.
-- Understand Java execution, concurrency, and internal mechanisms.
+- Understand Java execution and JVM internals.
+- Understand concurrency, multithreading, and asynchronous execution.
+- Understand Java memory management and application execution.
 
 ---
 
@@ -62,134 +70,95 @@ This phase builds the foundation required for Java development and future backen
 
 DSA is an essential part of my software engineering learning journey. This phase focuses on improving problem-solving skills, algorithmic thinking, and the ability to select efficient solutions.
 
-**Status:** In progress — **81 problems solved in Java** across 9 topic areas. Code, notes and a per-problem README (question, brute force, optimal solution, pseudocode, and time/space complexity explained) live in the **[Data-Structures-And-Algorithm-(Java)](./Data-Structures-And-Algorithm-%28Java%29/)** folder. More topics will be added as I learn them.
+**Learning Roadmap:** [Striver's A2Z DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet?open=2070)
+
+**Implementation Language:** Java
+
+**Status:** In Progress — Currently learning Greedy Algorithms.
 
 ### Learning Approach
 
 - Understand the problem before coding.
-- Start with a straightforward (brute force) solution.
+- Start with a straightforward brute-force solution.
 - Identify suitable data structures and algorithms.
-- Improve the solution when possible.
-- Analyse time and space complexity — and be able to explain *why* it is O(n), O(n²), O(log n), etc.
-- Explain how the approach was reached, not just what it is.
+- Improve the solution whenever possible.
+- Analyse time and space complexity.
+- Explain why a solution works, not just what it does.
+- Write pseudocode and perform dry runs.
 - Test edge cases.
 - Practise solving problems independently.
 - Revisit difficult problems and strengthen understanding.
 
-### DSA Progress
+### DSA Progress — Striver's A2Z Roadmap
 
-| # | Topic | Problems | Key Ideas Practised | Status |
-|---|---|:---:|---|:---:|
-| 1 | Logic Building — Patterns | 22 | Nested loops, row/column formulas, spaces + stars | ✅ |
-| 2 | Basic Maths | 13 | Digit extraction, GCD / LCM (Euclid), primes, √n optimisation, Sieve | ✅ |
-| 3 | Basic Arrays | 4 | Traversal, two pointers | ✅ |
-| 4 | Basic Hashing | 3 | HashMap, frequency counting | ✅ |
-| 5 | Basic Recursion | 10 | Base condition, call stack, head vs tail recursion | ✅ |
-| 6 | Basic Strings | 8 | Two pointers, frequency arrays, string rotation, custom comparators | ✅ |
-| 7 | Sorting Algorithms | 7 | Selection, Bubble, Insertion, Merge, Quick, recursive Bubble and Insertion | ✅ |
-| 8 | Arrays — Easy | 8 | Linear search, max / second max, two pointers, XOR trick | ✅ |
-| 9 | Arrays — Medium | 6 | Array rotation (reversal), merge with two pointers, Moore's Voting, leaders | ✅ |
-| | **Total** | **81** | | |
+| # | Topic | Status |
+|---|---|---|
+| 1 | Learn the Basics / Beginner Problems | ✅ Completed |
+| 2 | Sorting Techniques | ✅ Completed |
+| 3 | Arrays — Easy and Medium | ✅ Completed |
+| 4 | Arrays — Hard Problems | ✅ Completed |
+| 5 | Binary Search | ✅ Completed |
+| 6 | Strings — Basic and Medium | ✅ Completed |
+| 7 | Hashing | ✅ Completed |
+| 8 | Recursion and Backtracking | ✅ Completed |
+| 9 | Linked List | ✅ Completed |
+| 10 | Bit Manipulation | ✅ Completed |
+| 11 | Greedy Algorithms | 🔄 In Progress |
+| 12 | Sliding Window and Two Pointers | ⬜ Not Started |
+| 13 | Stack and Queues | ⬜ Not Started |
+| 14 | Binary Trees | ⬜ Not Started |
+| 15 | Binary Search Trees | ⬜ Not Started |
+| 16 | Heaps | ⬜ Not Started |
+| 17 | Graphs | ⬜ Not Started |
+| 18 | Dynamic Programming | ⬜ Not Started |
+| 19 | Tries | ⬜ Not Started |
+| 20 | Strings — Advanced Algorithms | ⬜ Not Started |
 
-<details>
-<summary><b>📂 Problem checklist (click to expand)</b></summary>
+**Legend:**
 
-#### 1. Logic Building — Patterns (22)
-- [x] Easy / Medium — Patterns 1 to 11 (square, triangles, number triangles, pyramid, inverted pyramid, diamond, half diamond, alternating 1/0)
-- [x] Harder — Patterns 12 to 22 (mirrored numbers, Floyd's triangle, alphabet triangles and pyramid, butterflies, hollow square, concentric squares)
+- ✅ Completed
+- 🔄 In Progress
+- ⬜ Not Started
 
-#### 2. Basic Maths (13)
-- [x] Count Digits
-- [x] Count Odd Digits
-- [x] Reverse a Number
-- [x] Palindrome Number
-- [x] Largest Digit in a Number
-- [x] Factorial
-- [x] Armstrong Number
-- [x] Perfect Number
-- [x] Prime Number Check
-- [x] Count Primes up to N
-- [x] GCD of Two Numbers
-- [x] LCM of Two Numbers
-- [x] Divisors of a Number
+*Note: Progress is tracked at the topic level. Individual problems and implementations are maintained in the DSA repository.*
 
-#### 3. Basic Arrays (4)
-- [x] Sum of Array Elements
-- [x] Count Odd Numbers in an Array
-- [x] Check if Array is Sorted
-- [x] Reverse an Array
+### Previously Practised Concepts
 
-#### 4. Basic Hashing (3)
-- [x] Highest Occurring Element
-- [x] Second Highest Occurring Element
-- [x] Sum of Highest and Lowest Frequency
+**Programming and Problem Solving**
+- Pattern problems
+- Basic mathematics
+- Recursion
+- Sorting algorithms
+- Array and string manipulation
 
-#### 5. Basic Recursion (10)
-- [x] Sum of First N Numbers
-- [x] Factorial
-- [x] Sum of Array Elements
-- [x] Reverse a String
-- [x] String Palindrome
-- [x] Prime Number
-- [x] Reverse an Array
-- [x] Check if Array is Sorted
-- [x] Sum of Digits (Digital Root)
-- [x] Fibonacci Number
+**Data Structures**
+- Arrays
+- Hashing
+- Linked Lists
 
-#### 6. Basic Strings (8)
-- [x] Reverse a String
-- [x] Palindrome String
-- [x] Largest Odd Number in a String
-- [x] Longest Common Prefix
-- [x] Isomorphic Strings
-- [x] Rotate String
-- [x] Valid Anagram
-- [x] Sort Characters by Frequency
+**Algorithms and Techniques**
+- Binary Search
+- Bit Manipulation
+- Two Pointers
+- Greedy Algorithms (currently learning)
 
-#### 7. Sorting Algorithms (7)
-- [x] Selection Sort
-- [x] Bubble Sort
-- [x] Insertion Sort
-- [x] Merge Sort
-- [x] Quick Sort
-- [x] Recursive Bubble Sort
-- [x] Recursive Insertion Sort
+### Complexity Cheat-Sheet
 
-#### 8. Arrays — Easy (8)
-- [x] Linear Search
-- [x] Largest Element
-- [x] Second Largest Element
-- [x] Maximum Consecutive Ones
-- [x] Left Rotate by One
-- [x] Move Zeros to End
-- [x] Remove Duplicates from Sorted Array
-- [x] Find the Missing Number
-
-#### 9. Arrays — Medium (6)
-- [x] Left Rotate Array by K Places
-- [x] Union of Two Sorted Arrays
-- [x] Intersection of Two Sorted Arrays
-- [x] Majority Element (> n/2)
-- [x] Leaders in an Array
-- [x] Rearrange Array Elements by Sign
-
-</details>
-
-### Complexity Cheat-Sheet (from the problems above)
-
-| Complexity | Where it came from |
+| Complexity | Where it is commonly used |
 |---|---|
-| **O(1)** | Formula-based answers (Sum of N, digital root, LCM from GCD) |
-| **O(log n)** | Dividing by 10 per digit, Euclid's GCD (the number shrinks by half every two steps) |
-| **O(√n)** | Prime / perfect number / divisors — divisors come in pairs, so stop at √n |
-| **O(n)** | One pass over the data — most array, string and hashing problems |
-| **O(n log n)** | Merge Sort (log n levels × n work per level), Quick Sort (average), sorting-based approaches |
-| **O(n²)** | Nested loops — brute-force array problems, Bubble / Selection / Insertion Sort, all patterns |
-| **O(2ⁿ)** | Naive recursive Fibonacci (each call branches into two) |
+| **O(1)** | Constant-time operations, direct indexing |
+| **O(log n)** | Binary Search |
+| **O(√n)** | Prime checking and divisor problems |
+| **O(n)** | Array traversal, hashing, linear search |
+| **O(n log n)** | Merge Sort, average-case Quick Sort |
+| **O(n²)** | Nested loops, basic sorting algorithms |
+| **O(2ⁿ)** | Exponential recursive solutions |
 
 ### What's Next in DSA
 
-More topics will be added here as I learn them. No topic is marked completed in advance.
+Continue following Striver's A2Z DSA Sheet, completing the remaining topics step by step.
+
+All Java implementations, problem explanations, pseudocode, brute-force and optimal approaches, and time/space complexity analysis are maintained in the **[Data-Structures-And-Algorithm-(Java)](./Data-Structures-And-Algorithm-%28Java%29/)** folder.
 
 ---
 
@@ -197,15 +166,15 @@ More topics will be added here as I learn them. No topic is marked completed in 
 
 These concepts help me understand what happens behind the code and how applications execute.
 
-- [ ] DBMS
+### Topics
+
+- [ ] Database Management Systems (DBMS) — 🔄 In Progress
 - [ ] Operating Systems
 - [ ] Computer Networks
-- [ ] Memory Management
-- [ ] Asynchronous Programming
 
 ### Learning Goal
 
-Build a solid understanding of processes, threads, memory, networking, concurrency, and asynchronous execution.
+Build a solid understanding of database architecture, indexing, transactions, processes, threads, networking, and application execution.
 
 ---
 
@@ -213,68 +182,156 @@ Build a solid understanding of processes, threads, memory, networking, concurren
 
 ## 4.1 Java Foundation Before Frameworks
 
-Before moving into backend frameworks, I will learn the tools and concepts needed to work with Java applications.
+Before moving into backend frameworks, I focused on understanding the tools and concepts required to develop Java applications.
 
-- [ ] JDBC — Java Database Connectivity
-- [ ] Java Spring Boot
+### Completed Topics
 
-### Supporting Tools and Concepts
-
-- [ ] Maven — Build and Dependency Management
-- [ ] JUnit — Unit Testing
+- [x] JDBC — Java Database Connectivity
+- [x] Maven — Build and Dependency Management
+- [x] JUnit 5 — Unit Testing
 
 ### Learning Goal
 
-Understand database connectivity, application structure, dependency management, and testing before building larger backend applications.
+- Understand database connectivity using JDBC.
+- Understand project structure and dependency management.
+- Learn Maven build lifecycle and project management.
+- Write unit tests using JUnit 5.
+- Understand how to structure and test Java applications.
 
 ---
 
 ## 4.2 Spring Boot and Backend Engineering
 
-After learning the Java and Spring Boot foundations, I will focus on building backend applications and understanding their architecture.
+<badge color="info">In Progress</badge>
+
+After building a strong Java foundation, I am moving towards developing backend applications using Spring Boot.
 
 ### Topics
 
-- [ ] Asynchronous Processing
-- [ ] Kafka — Event Streaming and Messaging
-- [ ] Caching
-- [ ] Redis — In-Memory Data Store and Caching
+- [ ] Spring Boot Fundamentals — 🔄 In Progress
+- [ ] Spring Core and Dependency Injection
+- [ ] Spring Beans and Application Context
+- [ ] Spring MVC
+- [ ] Spring Data JPA
+- [ ] Hibernate and ORM
+- [ ] Spring Security
+- [ ] Authentication and Authorization
+- [ ] Exception Handling and Validation
+- [ ] Database Integration
+- [ ] Building RESTful Applications
+
+### Supporting Tools and Concepts
+
+- [x] Maven — Build and Dependency Management
+- [x] JUnit 5 — Unit Testing
+- [x] JDBC — Database Connectivity
 
 ### Learning Goal
 
-Understand how backend applications process tasks asynchronously, communicate through messaging systems, and improve performance using caching.
+Understand how to build structured backend applications using Spring Boot, connect databases, implement business logic, and develop secure and maintainable APIs.
 
 ---
 
 # 5. 🌐 Backend Engineering Concepts
 
-These topics help me understand how applications communicate, how APIs should be designed, and how code is structured at the class level.
+These topics help me understand how applications communicate, how APIs should be designed, and how backend systems are structured.
 
-- [ ] HTTP and Networking
-- [ ] REST API Design
-- [ ] Low-Level Design (LLD) — *in progress*
+## 5.1 HTTP and REST API Design
 
-### HTTP and Networking
+<badge color="info">In Progress</badge>
 
-Understand HTTP requests and responses, methods, status codes, headers, HTTPS, and the networking concepts needed for backend development.
+### Topics
 
-### REST API Design
+- [ ] HTTP Fundamentals
+- [ ] HTTP Methods
+- [ ] HTTP Status Codes
+- [ ] Request and Response Headers
+- [ ] HTTPS
+- [ ] REST Architectural Principles
+- [ ] Resource-Based API Design
+- [ ] Request and Response Structures
+- [ ] API Validation
+- [ ] Exception Handling and Error Responses
+- [ ] Pagination and Filtering
+- [ ] API Versioning
 
-Learn resource-based API design, request and response structures, error handling, API validation, and maintainable endpoint design.
+### Learning Goal
 
-### Low-Level Design (LLD)
+Understand how clients communicate with backend applications and how to design predictable, scalable, and maintainable REST APIs.
 
-LLD is where code starts to take shape — the bridge between architecture and actual implementation. It is granular, implementation-focused, and applies Object-Oriented Programming principles. Code, class diagrams, notes and interview questions live in the **[Low-Level-Design](./Low-Level-Design/README.md)** folder.
+---
+
+## 5.2 Advanced Backend Concepts
+
+These concepts focus on building efficient, scalable, and reliable backend applications.
+
+### Topics
+
+- [ ] Asynchronous Processing in Backend Applications
+- [ ] Kafka — Event Streaming and Messaging
+- [ ] Caching Strategies
+- [ ] Redis — In-Memory Data Store and Caching
+- [ ] Database Transactions and Concurrency
+- [ ] Microservices Architecture
+- [ ] Inter-Service Communication
+
+### Learning Goal
+
+Understand how backend applications process tasks asynchronously, communicate through messaging systems, handle concurrent operations, and improve performance using caching.
+
+---
+
+## 5.3 Low-Level Design (LLD)
+
+<badge color="success">Completed</badge>
+
+LLD is where code starts to take shape — the bridge between architecture and actual implementation. It focuses on class-level design, object relationships, design principles, and design patterns.
+
+Code, class diagrams, notes, and interview questions are maintained in the **[Low-Level-Design](./Low-Level-Design/README.md)** folder.
+
+### Completed Topics
 
 - [x] Introduction — LLD vs HLD, DRY / KISS / YAGNI
 - [x] SOLID Principles
 - [x] UML and Class Diagrams (notation and class relationships)
-- [x] Creational Patterns — Singleton, Factory, Abstract Factory, Builder, Prototype *(5 / 5)*
-- [x] Structural Patterns — Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy *(7 / 7)*
-- [ ] Behavioural Patterns — Chain of Responsibility, Command, Interpreter, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method, Visitor *(0 / 11)*
-- [ ] Practise designing complete systems on my own
 
-**Learning Goal:** design classes and relationships cleanly, apply SOLID and design patterns, and explain design choices in interviews.
+**Creational Design Patterns — 5/5**
+
+- [x] Singleton
+- [x] Factory
+- [x] Abstract Factory
+- [x] Builder
+- [x] Prototype
+
+**Structural Design Patterns — 7/7**
+
+- [x] Adapter
+- [x] Bridge
+- [x] Composite
+- [x] Decorator
+- [x] Facade
+- [x] Flyweight
+- [x] Proxy
+
+**Behavioural Design Patterns — 11/11**
+
+- [x] Chain of Responsibility
+- [x] Command
+- [x] Interpreter
+- [x] Iterator
+- [x] Mediator
+- [x] Memento
+- [x] Observer
+- [x] State
+- [x] Strategy
+- [x] Template Method
+- [x] Visitor
+
+- [x] Practise designing complete systems independently
+
+### Learning Goal
+
+Design classes and relationships cleanly, apply SOLID principles and design patterns, and confidently explain design choices during interviews.
 
 ---
 
@@ -282,20 +339,20 @@ LLD is where code starts to take shape — the bridge between architecture and a
 
 Version control, automation, containers, and operating-system tools are important for developing and deploying real-world applications.
 
+### Topics
+
 - [ ] Git
 - [ ] GitHub
 - [ ] CI/CD
 - [ ] Docker
-- [ ] Kubernetes
 - [ ] Linux
 
 ### Learning Goal
 
-- Track code changes with Git.
+- Track code changes using Git.
 - Maintain projects and collaborate through GitHub.
 - Understand automated build, test, and deployment pipelines.
 - Package applications using Docker.
-- Learn container orchestration with Kubernetes.
 - Use Linux commands and understand the environment in which applications run.
 
 ---
@@ -304,14 +361,21 @@ Version control, automation, containers, and operating-system tools are importan
 
 ## AWS — Amazon Web Services
 
+### Topics
+
 - [ ] AWS Fundamentals
 - [ ] Cloud Infrastructure and Services
+- [ ] IAM and Security
+- [ ] Compute Services
+- [ ] Storage Services
+- [ ] Database Services
 - [ ] Application Deployment
 - [ ] Cloud Operations and Monitoring
+- [ ] AWS Certification Preparation
 
 ### Learning Goal
 
-Understand cloud infrastructure and learn how to deploy, operate, and monitor backend applications in a cloud environment.
+Understand cloud infrastructure and learn how to deploy, operate, secure, and monitor backend applications in a cloud environment.
 
 ---
 
@@ -319,32 +383,46 @@ Understand cloud infrastructure and learn how to deploy, operate, and monitor ba
 
 | Learning Area | Status |
 |---|---|
-| Java Programming Fundamentals | In Progress |
-| Data Structures and Algorithms | In Progress — 81 problems solved (9 topic areas) |
-| Computer Science Fundamentals | Not Completed |
-| Java Backend Development | Not Completed |
-| Backend Engineering Concepts (incl. Low-Level Design) | In Progress |
-| DevOps and Engineering Tools | Not Completed |
-| Cloud Computing — AWS | Not Completed |
+| Java Programming Fundamentals | ✅ Completed |
+| Data Structures and Algorithms | 🔄 In Progress |
+| Computer Science Fundamentals | 🔄 In Progress |
+| Java Backend Tools — JDBC, Maven, JUnit | ✅ Completed |
+| Spring Boot | 🔄 In Progress |
+| REST API Design | 🔄 In Progress |
+| Advanced Backend Concepts | ⬜ Not Started |
+| Low-Level Design | ✅ Completed |
+| DevOps and Engineering Tools | ⬜ Not Started |
+| Cloud Computing — AWS | ⬜ Not Started |
 
 ---
 
 # 📝 My Learning Principles
 
-- **Fundamentals first:** Understand concepts before depending on frameworks.
-- **Practice consistently:** Write code and solve problems regularly.
-- **Understand, don't memorise:** Focus on why a solution works.
-- **Write clean code:** Prioritise readability and maintainability.
-- **Think about complexity:** Consider time and space efficiency.
-- **Build progressively:** Strengthen Java before moving to advanced backend concepts.
-- **Learn through implementation:** Apply concepts in practical projects.
-- **Understand production:** Consider security, performance, reliability, and maintainability.
+- **Fundamentals First:** Understand concepts before depending on frameworks.
+- **Practice Consistently:** Write code and solve problems regularly.
+- **Understand, Don't Memorise:** Focus on why a solution works.
+- **Write Clean Code:** Prioritise readability and maintainability.
+- **Think About Complexity:** Consider time and space efficiency.
+- **Build Progressively:** Strengthen Java before moving to advanced backend concepts.
+- **Learn Through Implementation:** Apply concepts in practical projects.
+- **Understand Production:** Consider security, performance, reliability, and maintainability.
+- **Solve Independently:** Develop the ability to approach unfamiliar problems without depending on existing solutions.
 
 ---
 
 # 🚀 Final Goal
 
-My goal is to become a **Java Software Engineer** who can solve programming problems, design and build backend applications, work with databases and APIs, understand system architecture, and deploy applications to production environments.
+My goal is to become a **Java Software Engineer** who can:
+
+- Solve programming problems independently and efficiently.
+- Understand Java internals and computer science fundamentals.
+- Design and develop backend applications using Spring Boot.
+- Work with relational databases and REST APIs.
+- Apply object-oriented principles and design patterns.
+- Design scalable and maintainable backend systems.
+- Understand distributed systems and microservices.
+- Deploy and maintain applications using Docker and AWS.
+- Build reliable, secure, and production-ready applications.
 
 I will progress step by step, strengthening each foundation before moving to the next stage.
 
