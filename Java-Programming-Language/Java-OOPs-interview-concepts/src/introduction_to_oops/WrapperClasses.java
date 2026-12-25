@@ -69,7 +69,7 @@ class FinalKeyword{
     }
 
     @Override
-    protected void finalize() throws Throwable {
+    public void finalize() throws Throwable {
         System.out.println("Object is destoryed and it shows this");
     }
 }

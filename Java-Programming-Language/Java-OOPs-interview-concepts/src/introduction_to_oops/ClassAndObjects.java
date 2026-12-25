@@ -82,7 +82,7 @@ public class ClassAndObjects {
         System.out.println(stdDetails.studentName);
         System.out.println(stdDetails.rollNumber);
 
-        // This tells that the change via refernce variable two will reflect on the refernce variable one
+        // This tells that the change via reference variable two will reflect on the reference variable one
         StudentData one = new StudentData( 39, "Someone");
         System.out.println(one.studentName);
         System.out.println(one.rollNumber);
